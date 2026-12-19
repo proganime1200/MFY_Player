@@ -1,6 +1,6 @@
 MFY Player
 
-Privacy Policy for PictureViewer
+Privacy Policy for MFY Player
 
 Last Updated: December 19, 2026
 
@@ -10,7 +10,7 @@ We BurgeerGamez operates the MFY Player application (the "Service"). We are comm
 
 Because PictureViewer is a combined libmpv rendering with GPU optical flow frame interpolation to achieve 60 fps even on lower tier devices for free, we minimize data collection to protect your privacy. However, to provide our core features, the app requires access to certain device permissions:
 
-Device Storage / Media Files: The app requires access to your device's internal storage or SD card to scan, catalog, and play your local audio files (MP3s, FLACs, etc.). This data remains entirely on your device and is never uploaded to our servers.
+Device Storage / Media Files: The app requires access to your device's internal storage or SD card to scan, catalog, and play your local video files (mp4, mkv, etc.). This data remains entirely on your device and is never uploaded to our servers.
 
 Device Information & Crash Logs: If the app crashes, we may collect anonymous technical data (such as your device model, operating system version, and crash logs) via third-party services (like Firebase Crashlytics) to help us fix bugs and improve performance.
 
@@ -18,7 +18,7 @@ Device Information & Crash Logs: If the app crashes, we may collect anonymous te
 
 We do not sell, trade, or rent your personal or device data to third parties. We only share anonymous, aggregated technical data with analytics and crash-reporting services to improve the application. 3. Data Retention and Security
 
-Local Data: Your music library data, playlists, and settings are stored locally on your device. Deleting the app will erase this data from your device.
+Local Data: Your video files and settings are stored locally on your device. Deleting the app will erase this data from your device.
 
 Online Data: The app may host a online service like play from link
 
