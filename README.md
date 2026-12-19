@@ -1,14 +1,14 @@
-PictureViewer
+MFY Player
 
 Privacy Policy for PictureViewer
 
-Last Updated: June 1, 2026
+Last Updated: December 19, 2026
 
-We BurgeerGamez operates the PictureViewer application (the "Service"). We are committed to protecting your privacy and being transparent about how we handle your data.
+We BurgeerGamez operates the MFY Player application (the "Service"). We are committed to protecting your privacy and being transparent about how we handle your data.
 
     Information We Collect and How We Use It
 
-Because PictureViewer is a simple image/ comics/ manga viewer, we minimize data collection to protect your privacy. However, to provide our core features, the app requires access to certain device permissions:
+Because PictureViewer is a combined libmpv rendering with GPU optical flow frame interpolation to achieve 60 fps even on lower tier devices for free, we minimize data collection to protect your privacy. However, to provide our core features, the app requires access to certain device permissions:
 
 Device Storage / Media Files: The app requires access to your device's internal storage or SD card to scan, catalog, and play your local audio files (MP3s, FLACs, etc.). This data remains entirely on your device and is never uploaded to our servers.
 
@@ -20,7 +20,7 @@ We do not sell, trade, or rent your personal or device data to third parties. We
 
 Local Data: Your music library data, playlists, and settings are stored locally on your device. Deleting the app will erase this data from your device.
 
-Online Data: The app may host a online service to help assist the app with such services like ai processing
+Online Data: The app may host a online service like play from link
 
 Security: We implement standard security measures to protect any anonymous data we process, but please remember that no method of transmission over the internet is 100% secure.
 
